@@ -1,4 +1,4 @@
-const CACHE_NAME = "hitfit-site-v1";
+const CACHE_NAME = "hitfit-site-v2";
 const APP_FILES = ["./", "./index.html", "./enhancements.css", "./favicon.svg", "./site.webmanifest"];
 
 self.addEventListener("install", (event) => {
